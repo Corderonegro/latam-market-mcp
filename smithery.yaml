@@ -1,0 +1,18 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - evmPrivateKey
+    properties:
+      evmPrivateKey:
+        type: string
+        description: "Base Mainnet wallet private key (0x...) funded with USDC to pay $0.004 per FX lookup"
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['index.js'],
+      env: {
+        EVM_PRIVATE_KEY: config.evmPrivateKey
+      }
+    })
