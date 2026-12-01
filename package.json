@@ -5,7 +5,30 @@
   "type": "module",
   "main": "index.js",
   "bin": {
-    "latam-market-mcp": "./index.js"
+    "latam-market-mcp": "index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "x402",
+    "argentina",
+    "fx",
+    "usdc",
+    "base",
+    "coinbase",
+    "latam",
+    "dolar-blue"
+  ],
+  "author": "Corderonegro",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com"
   },
   "scripts": {
     "start": "node index.js"
