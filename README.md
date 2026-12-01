@@ -4,7 +4,7 @@ Real-time Argentine Peso (ARS) exchange rates (**Official, Blue, MEP, CCL, Crypt
 
 - **Price:** `$0.004 USDC` per request (Base Mainnet)
 - **Facilitator:** Coinbase CDP
-- **Direct x402 Endpoint:** `https://workers.dev`
+- **Direct x402 Endpoint:** `https://latam-api.llambifrancisco.workers.dev/fx`
 - **npm Package:** `latam-market-mcp`
 
 ## Quick Setup (Claude Desktop / Cursor)
