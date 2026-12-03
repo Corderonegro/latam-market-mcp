@@ -1,7 +1,7 @@
 {
   "name": "latam-market-mcp",
   "version": "1.2.1",
-  "description": "MCP Server for real-time Argentina & LATAM FX rates (Official, Blue, MEP, CCL, Crypto USDC) powered by x402 micropayments on Base",
+  "description": "Real-time LATAM FX rates (ARS, BRL, MXN, CLP) & KYB credit risk checks via x402 on Base.",
   "type": "module",
   "main": "index.js",
   "bin": {
@@ -40,5 +40,5 @@
     "viem": "^2.23.0",
     "zod": "^3.24.0"
   },
-  "mcpName": "io.github.corderonegro/latam-market-mcp"
+  "mcpName": "io.github.Corderonegro/latam-market-mcp"
 }
