@@ -1,6 +1,6 @@
 {
   "name": "latam-market-mcp",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Real-time LATAM FX rates (ARS, BRL, MXN, CLP) & KYB credit risk checks via x402 on Base.",
   "type": "module",
   "main": "index.js",
