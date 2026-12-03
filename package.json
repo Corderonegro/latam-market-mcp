@@ -1,6 +1,6 @@
 {
   "name": "latam-market-mcp",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "MCP Server for real-time Argentina & LATAM FX rates (Official, Blue, MEP, CCL, Crypto USDC) powered by x402 micropayments on Base",
   "type": "module",
   "main": "index.js",
