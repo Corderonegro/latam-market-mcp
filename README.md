@@ -1,15 +1,20 @@
-# LATAM Market & Argentina FX Intelligence MCP Server
+# LATAM Market & Credit Risk Intelligence MCP Server
 
-Real-time Argentine Peso (ARS) exchange rates (**Official, Blue, MEP, CCL, Crypto USDC**) and calculated percentage spreads for autonomous AI agents (Claude, Cursor, Windsurf, LangChain), powered by **x402 micropayments** on **Base Mainnet**.
+Real-time Latin America FX rates (Argentina, Brazil, Mexico, Chile) and official Argentine Central Bank (BCRA) KYB & Credit Risk reports for AI agents, powered by x402 v2 micropayments on Base Mainnet (`eip155:8453`).
 
-- **Price:** `$0.004 USDC` per request (Base Mainnet)
 - **Facilitator:** Coinbase CDP
-- **Direct x402 Endpoint:** `https://latam-api.llambifrancisco.workers.dev/fx`
-- **npm Package:** `latam-market-mcp`
+- **Base API:** `https://workers.dev`
+- **npm Package:** `latam-market-mcp` (`v1.1.0`)
+
+## Available Tools & Pricing (USDC on Base)
+
+| Tool | Endpoint | Price | Description |
+| :--- | :--- | :--- | :--- |
+| `get_argentina_fx_rates` | `GET /fx` | **`$0.004`** | Live Argentina USD/ARS rates & spreads |
+| `get_latam_regional_fx_rates` | `GET /fx/latam` | **`$0.006`** | Live LATAM USD FX rates (BRL, MXN, CLP, ARS) |
+| `check_argentina_credit_risk` | `GET /risk/ar/:cuit` | **`$0.080`** | Official BCRA Central de Deudores KYB risk report |
 
 ## Quick Setup (Claude Desktop / Cursor)
-
-Add this to your `claude_desktop_config.json` or MCP settings:
 
 ```json
 {
@@ -24,6 +29,3 @@ Add this to your `claude_desktop_config.json` or MCP settings:
   }
 }
 ```
-
-## Tools
-- `get_argentina_fx_rates`: Fetches live buy/sell rates for Official, Blue, MEP, CCL, and Crypto USDC in ARS plus percentage spreads vs. Official rate.
